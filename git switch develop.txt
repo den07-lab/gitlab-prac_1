@@ -1,0 +1,11 @@
+git switch develop
+
+git pull --ff-only origin develop
+
+git switch -c feature/payment
+
+git add .
+
+git commit -m "Implemented payment functionality"
+
+git push -u origin feature/payment
